@@ -1,0 +1,28 @@
+[package]
+name = "smart-tank"
+version = "0.1.0"
+description = "Smart Tank — HP Smart Tank 7600 Printer Control"
+authors = ["Zach"]
+license = "MIT"
+edition = "2021"
+rust-version = "1.77.2"
+
+[lib]
+name = "smart_tank_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["tray-icon", "image-png"] }
+tauri-plugin-dialog = "2"
+tauri-plugin-notification = "2"
+tauri-plugin-shell = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+reqwest = { version = "0.12", features = ["rustls-tls"], default-features = false }
+quick-xml = { version = "0.37", features = ["serialize"] }
+tokio = { version = "1", features = ["full"] }
+base64 = "0.22"
+log = "0.4"

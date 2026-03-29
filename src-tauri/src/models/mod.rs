@@ -1,0 +1,9 @@
+pub mod status;
+pub mod consumables;
+pub mod usage;
+pub mod media;
+pub mod print_config;
+pub mod jobs;
+pub mod scanner;
+pub mod fax;
+pub mod device_info;
